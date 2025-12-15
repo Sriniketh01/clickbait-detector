@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+*.egg-info/
+dist/
+build/
+
+# Model files (too large for git)
+models/neural_model/
+*.pkl
+*.pth
+*.bin
+
+# Data files
+data/raw/*.csv
+data/processed/*.csv
+
+# Results (keeping folder structure but excluding some large files)
+results/metrics/*.json
+results/error_analysis/*.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs
+*.log
